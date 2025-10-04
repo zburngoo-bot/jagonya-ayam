@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #FFC300;
+    --secondary-color: #D9534F;
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --background-color: #ffffff;
+    --card-background: #f9f9f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hero {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.hero h1 {
+    font-size: 7em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 0px var(--text-light);
+}
+
+.hero .tagline {
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.menu-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.menu-section {
+    padding: 4px 0;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 2em;
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.menu-item {
+    background: var(--card-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid var(--primary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.item-name {
+    font-weight: 600;
+    font-size: 1.1em;
+    color: var(--text-dark);
+}
+
+.item-price {
+    font-weight: 700;
+    font-size: 1.1em;
+    color: var(--secondary-color);
+    padding: 5px 10px;
+    background-color: #ffe8a1;
+    border-radius: 4px;
+}
+
+.contact-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.contact-section p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: var(--text-light);
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.whatsapp-button:hover {
+    background-color: #0dc54e;
+    transform: translateY(-2px);
+}
+
+.whatsapp-button i {
+    margin-right: 8px;
+}
+
+.phone-number {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-top: 10px !important;
+}
+
+.location-section {
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+.location-section h2 {
+    font-size: 2em;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.location-section .address {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.map-button {
+    display: inline-block;
+    background-color: #4285F4;
+    color: var(--text-light);
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.map-button:hover {
+    background-color: #357ae8;
+    transform: translateY(-2px);
+}
+
+.map-button i {
+    margin-right: 8px;
+}
+
+footer {
+    background-color: var(--text-dark);
+    color: var(--text-light);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2.5em;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .whatsapp-button, .map-button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+    
+    .whatsapp-button i, .map-button i {
+        margin-right: 5px;
+    }
+}
+/* --- Styling Menu Item Link --- */
+.menu-item.link-item {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.menu-item.link-item:hover {
+    background-color: #ffe8a1;
+    transform: translateY(-2px);
+}
